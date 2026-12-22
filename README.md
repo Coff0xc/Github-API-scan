@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/assets/cover.jpg" width="100%" alt="Github-API-scan · AI key exposure review">
+</p>
+
 <h1 align="center">AI API Key Scanner</h1>
 
 <p align="center">
